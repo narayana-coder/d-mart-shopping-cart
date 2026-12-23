@@ -25,13 +25,3 @@ A simple shopping cart web application built using HTML, CSS, and JavaScript.
 ## API
 
 [Fake Store API](https://fakestoreapi.com/products)
-
-## Run Locally
-
-1. Clone this repository.
-2. Open the project folder.
-3. Open `index.html` in your browser.
-
-## Author
-
-Narayana
